@@ -100,7 +100,7 @@
     "wavesurfer.js": "^7.8.8"
   },
   "devDependencies": {
-    "@babel/core": "^7.27.3",
+    "@babel/core": "^7.29.6",
     "@babel/eslint-parser": "^7.22.15",
     "@babel/preset-env": "^7.27.2",
     "@babel/preset-react": "^7.27.1",
